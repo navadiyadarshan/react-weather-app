@@ -9,7 +9,7 @@
 ## Run it locally
 
 1. Install the packages: `npm install`
-2. Copy `.env.example` to `.env` and add your [OpenWeather API key](https://openweathermap.org/api)
+2. Create a file named `.env` with the line `VITE_APPID=your_key`, using your free [OpenWeather API key](https://openweathermap.org/api)
 3. Start the site: `npm run dev`
 
 ## Pages
