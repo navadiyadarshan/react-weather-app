@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import Icon from '../components/Icon.jsx'
 import PageHeader from '../components/PageHeader.jsx'
-import { AUTHOR, PROFILE_URL, REPO_URL, SITE_NAME } from '../config.js'
+import { AUTHOR, PORTFOLIO_URL, PROFILE_URL, REPO_URL, SITE_NAME } from '../config.js'
 import usePageTitle from '../hooks/usePageTitle.js'
 
 const PROMISES = [
@@ -35,6 +35,7 @@ function About() {
           <p>Full stack developer</p>
           <p>Anand, Gujarat, India</p>
           <ul>
+            <li><Out href={PORTFOLIO_URL}><Icon name="globe" size={20} /> My website</Out></li>
             <li><Out href={PROFILE_URL}><Icon name="code" size={20} /> GitHub</Out></li>
             <li><Link to="/contact"><Icon name="mail" size={20} /> Contact</Link></li>
           </ul>

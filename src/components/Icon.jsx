@@ -7,6 +7,7 @@ const PATHS = {
   pause: <path d="M9 6v12M15 6v12" />,
   check: <path d="M5 12.5l4.5 4.5L19 7.5" />,
   code: <path d="M8 7l-5 5 5 5M16 7l5 5-5 5" />,
+  globe: <><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c5 5.4 5 12.6 0 18M12 3c-5 5.4-5 12.6 0 18" /></>,
   mail: <path d="M3.5 6h17v12.5h-17zM4 7l8 6 8-6" />,
   close: <path d="M6 6l12 12M18 6L6 18" />,
   sunrise: <><path d="M3 19h18M7 19a5 5 0 0 1 10 0M12 10V3M9 6l3-3 3 3M4.5 12.5L6 14M19.5 12.5L18 14" /></>,

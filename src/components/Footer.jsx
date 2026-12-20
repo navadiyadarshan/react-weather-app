@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import Logo from './Logo.jsx'
-import { AUTHOR, POPULAR_CITIES } from '../config.js'
+import { AUTHOR, POPULAR_CITIES, PORTFOLIO_URL } from '../config.js'
 
 const GROUPS = [
   ['Site', [['/', 'Home'], ['/weather', 'Weather'], ['/about', 'About']]],
@@ -27,7 +27,7 @@ function Footer() {
         ))}
       </div>
       <div className="wrap footer-end">
-        <p>© 2025 {AUTHOR}. Open source under the MIT License.</p>
+        <p>© 2025 <a href={PORTFOLIO_URL} target="_blank" rel="noreferrer">{AUTHOR}</a>. Open source under the MIT License.</p>
         <p>Weather data by <a href="https://openweathermap.org/" target="_blank" rel="noreferrer">OpenWeather</a></p>
       </div>
     </footer>

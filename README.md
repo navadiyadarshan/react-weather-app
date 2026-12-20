@@ -107,4 +107,4 @@ Found a bug or have an idea? [Open an issue](https://github.com/navadiyadarshan/
 
 ## License
 
-[MIT](LICENSE) © 2025 Darshan Navadiya. You can use, change, share and sell the code if you keep the copyright and license notice. The license does not cover the weather data, which comes from OpenWeather under its own terms. The libraries keep their own licenses: React, React Router and Vite are MIT, and the Figtree font is under the SIL Open Font License.
+[MIT](LICENSE) © 2025 [Darshan Navadiya](https://darshan-navadiya.netlify.app). You can use, change, share and sell the code if you keep the copyright and license notice. The license does not cover the weather data, which comes from OpenWeather under its own terms. The libraries keep their own licenses: React, React Router and Vite are MIT, and the Figtree font is under the SIL Open Font License.
