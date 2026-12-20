@@ -19,7 +19,7 @@
 | `/` | Landing page with city search |
 | `/weather?q=Surat` | Current weather, highlights and 5-day forecast |
 | `/about`, `/faq`, `/contact` | Site information |
-| `/privacy`, `/terms` | Privacy Policy and Terms of Use |
+| `/privacy`, `/terms`, `/mit-license` | Privacy Policy, Terms of Use and the code license |
 
 The site name, repository link and policy date are in `src/config.js`. `public/_redirects` lets Netlify serve these paths directly.
 
@@ -100,3 +100,11 @@ The site name, repository link and policy date are in `src/config.js`. `public/_
         </ul>
     </ol>
 </ul>
+
+## Contributing
+
+Found a bug or have an idea? [Open an issue](https://github.com/navadiyadarshan/react-weather-app/issues). For a code change, fork the project, run `npm run build`, then open a pull request.
+
+## License
+
+[MIT](LICENSE) © 2025 Darshan Navadiya. You can use, change, share and sell the code if you keep the copyright and license notice. The license does not cover the weather data, which comes from OpenWeather under its own terms. The libraries keep their own licenses: React, React Router and Vite are MIT, and the Figtree font is under the SIL Open Font License.

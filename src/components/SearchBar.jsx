@@ -1,7 +1,6 @@
 import { useId, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Icon from './Icon.jsx'
-import LiquidGlass from './LiquidGlass.jsx'
 
 // Two decimals is about 1 km: enough for weather, without putting an exact position in the URL.
 const round = (n) => n.toFixed(2)
@@ -50,7 +49,7 @@ function SearchBar({ initialValue = '' }) {
 
   return (
     <div className="search">
-      <LiquidGlass className="search-glass" radius={34} bevel={30} scale={80} tint={0.58}>
+      <div className="glass search-glass">
         <form className="search-box" role="search" onSubmit={handleSubmit} noValidate>
           <label htmlFor={id} className="sr-only">City name</label>
           <Icon name="pin" />
@@ -59,7 +58,7 @@ function SearchBar({ initialValue = '' }) {
             onChange={(e) => setCity(e.target.value)} />
           <button type="submit" className="button">Check weather <Icon name="arrow" size={20} /></button>
         </form>
-      </LiquidGlass>
+      </div>
       <button type="button" className="locate" onClick={handleLocate} disabled={locating}>
         <Icon name="locate" size={20} /> {locating ? 'Finding your location…' : 'Use my location'}
       </button>

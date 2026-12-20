@@ -31,4 +31,8 @@ export const FAQ = [
     question: 'Can I rely on this for severe weather?',
     answer: 'No. For storms, floods or any safety decision, follow your national weather service and local authorities.',
   },
+  {
+    question: 'Is the code open source?',
+    answer: 'Yes, under the MIT License. You can read it, use it, change it and share it, as long as you keep the license notice with it. The weather data belongs to OpenWeather and is not part of that.',
+  },
 ]

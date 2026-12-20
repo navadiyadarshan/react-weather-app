@@ -24,6 +24,11 @@ function Terms() {
           Weather data is provided by OpenWeather and remains subject to its terms. Links to other sites are
           provided for convenience, and we aren’t responsible for their content.
         </p>
+        <h2>Open source code</h2>
+        <p>
+          These terms are for the website. Its code is open source, and you can copy and change it under
+          the <Link to="/mit-license">MIT License</Link>. That license does not cover the weather data.
+        </p>
         <h2>Availability</h2>
         <p>
           The site is provided as it is, without a promise that it will always be available or free of errors. It

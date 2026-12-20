@@ -9,6 +9,7 @@ import Faq from './pages/Faq.jsx'
 import Contact from './pages/Contact.jsx'
 import Privacy from './pages/Privacy.jsx'
 import Terms from './pages/Terms.jsx'
+import License from './pages/License.jsx'
 import NotFound from './pages/NotFound.jsx'
 import { readStore, writeStore } from './function/storage.js'
 
@@ -38,6 +39,7 @@ const App = () => {
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/terms" element={<Terms />} />
+          <Route path="/mit-license" element={<License />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

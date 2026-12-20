@@ -2,6 +2,14 @@
   "name": "weather-api",
   "private": true,
   "version": "1.0.0",
+  "description": "Current weather and a 5-day forecast for any city",
+  "license": "MIT",
+  "author": "Darshan Navadiya",
+  "homepage": "https://weather-x-info.netlify.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/navadiyadarshan/react-weather-app.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

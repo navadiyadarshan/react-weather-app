@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
 import Icon from './Icon.jsx'
-import LiquidGlass from './LiquidGlass.jsx'
 import Logo from './Logo.jsx'
 import Notch from './Notch.jsx'
 import UnitToggle from './UnitToggle.jsx'
@@ -16,7 +15,7 @@ const LINKS = [
 ]
 
 // At the top of a page the menu sits in a curved notch. Once the page scrolls, the notch lifts off
-// and becomes a pill of liquid glass.
+// and becomes a pill of frosted glass.
 function Header({ unit, onUnitChange }) {
   const [open, setOpen] = useState(false)
   const scrolled = useScrolled()
@@ -41,12 +40,12 @@ function Header({ unit, onUnitChange }) {
     <header className={scrolled ? 'site-header is-scrolled' : 'site-header'}>
       <div className="bar bar-logo">
         <Notch lifted={scrolled} />
-        <LiquidGlass className="bar-glass" frost={9} tint={0.7} />
+        <span className="glass bar-glass" />
         <Logo onClick={() => setOpen(false)} />
       </div>
       <div className="bar bar-nav">
         <Notch lifted={scrolled} />
-        <LiquidGlass className="bar-glass" frost={9} tint={0.7} />
+        <span className="glass bar-glass" />
         <nav id="site-nav" ref={navRef} className={open ? 'site-nav is-open' : 'site-nav'} aria-label="Main"
           onMouseLeave={pillHome}
           onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && pillHome()}>
@@ -61,11 +60,11 @@ function Header({ unit, onUnitChange }) {
         </nav>
       </div>
       <div className="bar bar-unit">
-        <LiquidGlass className="bar-glass" frost={9} tint={0.7} />
+        <span className="glass bar-glass" />
         <UnitToggle unit={unit} onChange={onUnitChange} />
       </div>
       <div className="bar bar-menu">
-        <LiquidGlass className="bar-glass" frost={9} tint={0.7} />
+        <span className="glass bar-glass" />
         <button type="button" className="menu-button" aria-expanded={open} aria-controls="site-nav"
           aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(!open)}>
           <Icon name={open ? 'close' : 'menu'} />

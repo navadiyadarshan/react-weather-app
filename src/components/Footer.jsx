@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom'
 import Logo from './Logo.jsx'
-import { POPULAR_CITIES, SITE_NAME } from '../config.js'
+import { AUTHOR, POPULAR_CITIES } from '../config.js'
 
 const GROUPS = [
   ['Site', [['/', 'Home'], ['/weather', 'Weather'], ['/about', 'About']]],
   ['Help', [['/faq', 'FAQ'], ['/contact', 'Contact']]],
-  ['Legal', [['/privacy', 'Privacy Policy'], ['/terms', 'Terms of Use']]],
+  ['Legal', [['/privacy', 'Privacy Policy'], ['/terms', 'Terms of Use'], ['/mit-license', 'MIT License']]],
   ['Cities', POPULAR_CITIES.slice(0, 4).map((c) => [`/weather?q=${encodeURIComponent(c)}`, c])],
 ]
 
@@ -27,7 +27,7 @@ function Footer() {
         ))}
       </div>
       <div className="wrap footer-end">
-        <p>© {new Date().getFullYear()} {SITE_NAME}</p>
+        <p>© 2025 {AUTHOR}. Open source under the MIT License.</p>
         <p>Weather data by <a href="https://openweathermap.org/" target="_blank" rel="noreferrer">OpenWeather</a></p>
       </div>
     </footer>
