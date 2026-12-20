@@ -1,0 +1,4 @@
+export const SITE_NAME = 'Weather X'
+export const REPO_URL = 'https://github.com/navadiyadarshan/react-weather-app'
+export const POLICY_UPDATED = 'Nov 30, 2024'
+export const POPULAR_CITIES = ['Mumbai', 'London', 'New York', 'Tokyo', 'Dubai']

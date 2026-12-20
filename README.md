@@ -6,14 +6,31 @@
     <li>The standout feature of this app is the 5-day weather forecast. It provides the maximum and minimum temperatures for each day, along with weather descriptions and corresponding images. The forecast is updated every 3 hours, giving users a detailed look at how the weather will change throughout the next five days.</li>
 </ul>
 <br>
+## Run it locally
+
+1. Install the packages: `npm install`
+2. Copy `.env.example` to `.env` and add your [OpenWeather API key](https://openweathermap.org/api)
+3. Start the site: `npm run dev`
+
+## Pages
+
+| Path | Page |
+| --- | --- |
+| `/` | Landing page with city search |
+| `/weather?q=Surat` | Current weather, highlights and 5-day forecast |
+| `/about`, `/faq`, `/contact` | Site information |
+| `/privacy`, `/terms` | Privacy Policy and Terms of Use |
+
+The site name, repository link and policy date are in `src/config.js`. `public/_redirects` lets Netlify serve these paths directly.
+
 <ul type="disk">
     <li><h2>About This Project</h2></li>
     <ol type="1">
         <li>React Components Structure:</li>
         <ul type="circle">
-            <li><b>Component-Based Architecture:</b> The project is built using React with just two main components: Card and ForecastCard.</li>
-            <li><b>Card Component:</b> Displays the current weather information, including city name, temperature, description, humidity, wind speed, etc.</li>
-            <li><b>ForecastCard Component:</b> Shows the 5-day weather forecast, displaying the maximum and minimum temperatures and weather descriptions for each day.</li>
+            <li><b>Component-Based Architecture:</b> The project is built using React, with pages in src/pages, shared parts in src/components and API calls in src/api.</li>
+            <li><b>Card Component:</b> The coloured tile that holds one reading, such as the sun path, wind compass or humidity level.</li>
+            <li><b>ForecastCard Component:</b> Shows one day of the forecast, with its icon and its low and high temperature on a shared scale.</li>
         </ul>
         <br>
         <li>Weather Data Fetching:</li>

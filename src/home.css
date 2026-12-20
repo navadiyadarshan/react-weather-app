@@ -1,0 +1,114 @@
+/* Report tiles */
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.tiles .tile { padding: .8rem .8rem 1.6rem; }
+.tiles h3, .tiles p { margin-inline: .7rem; }
+.tiles h3 { margin-block: 1.3rem .45rem; }
+.tiles p svg { vertical-align: -2px; color: var(--blue-deep); }
+.tile-art { display: grid; place-items: center; height: 210px; border-radius: 18px; }
+.art-blue { background: var(--blue); --cloud: #fff; }
+.art-pale { background: var(--pale); }
+.art-sun { background: var(--sun); }
+.mini { border-radius: 16px; background: #fff; padding: .8rem 1rem; font-size: .9rem; font-weight: 600; }
+.mini-days { display: grid; gap: .5rem; width: min(240px, 88%); }
+.mini-days > div { display: grid; grid-template-columns: 2rem 26px 1fr; align-items: center; gap: .7rem; }
+.mini-days i { position: relative; height: 8px; border-radius: 9px; background: var(--line); }
+.mini-days i b { position: absolute; inset-block: 0; border-radius: 9px; background: var(--blue); }
+.mini-hours { display: flex; gap: 1.1rem; }
+.mini-hours > div { display: grid; justify-items: center; gap: .4rem; white-space: nowrap; }
+
+.try-it { display: grid; grid-template-columns: 3fr 2fr; margin-top: 1rem; overflow: hidden; }
+.try-it-form { padding: clamp(1.5rem, 4vw, 2.75rem); }
+.try-it-form h3 { font-size: 1.6rem; }
+.try-it-form p { margin-top: .5rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: 1.5rem; }
+.chips button { min-height: 44px; padding: 0 1.1rem; border: 0; border-radius: 99px; background: var(--bg); font-weight: 550; }
+.chips button:hover { background: var(--line); }
+.chips button[aria-pressed='true'] { background: var(--blue); }
+.try-it-result { display: flex; align-items: center; justify-content: center; gap: 1.5rem; min-height: 260px; padding: 1.5rem; background: var(--pale); }
+.try-it-result strong, .try-it-result b, .try-it-result span { display: block; }
+.try-it-result strong { font-size: 1.2rem; }
+.try-it-result b { font-size: 4rem; line-height: 1.05; font-weight: 560; letter-spacing: -0.04em; }
+.try-it-result .wi { flex: 0 1 120px; }
+.try-it-result p { color: var(--ink); }
+
+/* How it works */
+.how { display: grid; grid-template-columns: 1fr 340px 1fr; align-items: center; gap: clamp(1.5rem, 4vw, 3.5rem); }
+.how-steps { display: grid; gap: 1rem; }
+.step { position: relative; display: grid; gap: .35rem; padding: 1.4rem; border: 0; border-radius: var(--round); background: transparent; color: var(--muted); text-align: left; }
+.step strong { font-size: 1.2rem; font-weight: 600; color: var(--ink); }
+.step:hover, .step[aria-pressed='true'] { background: #fff; }
+.step-icon { display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: .5rem; border-radius: 14px; background: var(--pale); color: var(--ink); }
+.step[aria-pressed='true'] .step-icon { background: var(--blue); }
+.screen { padding: .9rem; border-radius: 36px; background: var(--ink); color: #c5d3dd; text-align: center; }
+.screen-body { display: grid; grid-template-rows: auto 1fr; height: 400px; padding: 1.4rem; border-radius: 24px; background: #fff; color: var(--ink); }
+.screen-body > strong { font-size: 1.1rem; }
+.screen figcaption { display: flex; align-items: center; justify-content: space-between; padding: .5rem .2rem 0 .8rem; font-size: .875rem; }
+.screen figcaption button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: #ffffff1f; color: #fff; }
+.screen figcaption button:hover { background: #ffffff38; }
+.screen-search { display: grid; align-content: center; gap: .8rem; }
+.screen-search > * { display: flex; align-items: center; gap: .5rem; min-height: 54px; padding: 0 1.1rem; border-radius: 99px; background: var(--bg); font-weight: 600; }
+.screen-search > span { justify-content: center; background: var(--ink); color: #fff; }
+.screen-now { display: grid; place-content: center; justify-items: center; }
+.screen-now b { font-size: 4.5rem; line-height: 1.1; font-weight: 560; letter-spacing: -0.04em; }
+.screen-details { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin-top: 1rem; }
+.screen-details > div { display: grid; place-content: center; justify-items: center; gap: .5rem; border-radius: 18px; background: var(--pale); font-weight: 600; }
+.screen-days { display: grid; gap: .5rem; margin-top: 1rem; }
+.screen-days > div { display: grid; grid-template-columns: 1fr 40px 3rem; align-items: center; padding-inline: 1rem; border-radius: 16px; background: var(--bg); text-align: left; }
+.screen-days > div:first-child { background: var(--blue); }
+.screen-days b { text-align: right; }
+
+/* The steps play on their own. Everything waits while the demo is off screen. */
+.step-progress { position: absolute; inset: auto 1.4rem .6rem; height: 3px; border-radius: 99px; background: var(--blue); transform-origin: left; animation: how-progress 4.5s linear both; }
+.how.is-paused .step-progress { animation-play-state: paused; }
+.how.is-away * { animation-play-state: paused !important; }
+.typed i { font-style: normal; animation: how-type 1ms calc(.5s + var(--i) * .17s) both; }
+.caret { width: 2px; height: 1.3em; margin-left: -.35rem; background: var(--ink); animation: how-blink 1s step-end infinite; }
+.screen-search > span { animation: how-press .45s 2.3s ease-in-out; }
+.screen-now > *, .screen-details > div { animation: how-pop .55s cubic-bezier(.34, 1.45, .64, 1) both; }
+.screen-now > :nth-child(2) { animation-delay: .25s; }
+.screen-now > :nth-child(3) { animation-delay: .5s; }
+.screen-now .wi-sun { transform-origin: 32px 32px; animation: how-turn 14s linear infinite; }
+.screen-details > div { animation-delay: calc(var(--i) * .2s); }
+.screen-days > div { animation: how-slide .5s calc(var(--i) * .16s) cubic-bezier(.2, .8, .2, 1) both; }
+.screen-days > div:first-child { animation: how-slide .5s cubic-bezier(.2, .8, .2, 1) both, how-pick .35s 1.4s both; }
+@keyframes how-progress { from { transform: scaleX(0); } }
+@keyframes how-type { from { font-size: 0; } }
+@keyframes how-blink { 50% { opacity: 0; } }
+@keyframes how-press { 50% { transform: scale(.93); } }
+@keyframes how-pop { from { opacity: 0; transform: scale(.6); } }
+@keyframes how-turn { to { transform: rotate(360deg); } }
+@keyframes how-slide { from { opacity: 0; transform: translateX(28px); } }
+@keyframes how-pick { from { background: var(--bg); } }
+@media (prefers-reduced-motion: reduce) { .step-progress, .caret, .screen figcaption button { display: none; } }
+
+/* Detail tiles */
+.bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.bento .tile { padding: 1.6rem; }
+.bento h3 + p { margin-top: .4rem; }
+.badge { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 15px; background: var(--blue); }
+.bento-clocks { grid-row: span 2; display: flex; flex-direction: column; }
+.bento-clocks h3 { margin-top: 1.2rem; }
+.bento-clocks ul { margin-top: auto; padding-top: 1.5rem; }
+.bento-clocks li { display: flex; justify-content: space-between; align-items: baseline; padding-block: .75rem; border-top: 1px solid var(--line); }
+.bento-clocks b { font-size: 1.5rem; font-weight: 560; letter-spacing: -0.02em; }
+.bento-unit { display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; }
+.bento-unit-row { display: flex; align-items: center; justify-content: space-between; }
+.bento-unit-row b, .bento-days > b { font-size: 3.6rem; line-height: 1; font-weight: 560; letter-spacing: -0.04em; }
+.bento .bento-rain { background: var(--blue); }
+.bento .bento-rain p { color: var(--ink); }
+.rain-bars { display: flex; align-items: end; gap: .5rem; height: 110px; margin-top: 1.5rem; }
+.rain-bars i { flex: 1; border-radius: 8px; background: #fff; }
+.rain-bars i:nth-child(4) { background: var(--ink); }
+.bento .bento-days { display: grid; align-content: space-between; gap: 1.5rem; background: var(--sun); }
+.bento .bento-days p { color: var(--ink); }
+.bento-free { display: flex; align-items: center; gap: 1.1rem; }
+
+@media (max-width: 1000px) {
+  .how { grid-template-columns: 1fr 1fr; }
+  .screen { grid-column: 1 / -1; order: 1; width: min(340px, 100%); justify-self: center; }
+  .bento { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 700px) {
+  .tiles, .try-it, .how, .bento { grid-template-columns: minmax(0, 1fr); }
+  .how { gap: 1rem; }
+}

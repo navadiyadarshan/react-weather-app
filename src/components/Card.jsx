@@ -1,19 +1,10 @@
-import React from 'react'
-
-function Card({
-    moreClass = "",
-    imgOrsvg,
-    name,
-    data
-}) {
+function Card({ name, look = 'white', wide = false, children }) {
   return (
-    <div className={`box ${moreClass}`}>
-        <div>
-            {imgOrsvg}
-            <p>{name}<br /><span>{data}</span></p>
-        </div>
-    </div>
+    <section className={`card card-${look}${wide ? ' card-wide' : ''}`}>
+      <h3>{name}</h3>
+      {children}
+    </section>
   )
 }
 
-export default Card;
+export default Card
